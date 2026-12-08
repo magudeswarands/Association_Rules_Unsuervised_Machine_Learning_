@@ -1,0 +1,2 @@
+# Association_Rules_Unsuervised_Machine_Learning_
+It's called as Market_Basket_Analysis or Affinity Analysis, Works principle as What goes with What?"* Main Purpose this model: Cross_Selling(Combo Sell) and Upselling(High Value Sell based on features/Specifications) Apirori/FPGrowth Algorithm - To find the frequecny of items Association Rules Algorithm,association path of antecedant and consequent
